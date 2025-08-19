@@ -21,7 +21,7 @@ results = collection.query(
     n_results = 3,
 )
 
-# print(result)
+print(results)
 
 for idx, documents in enumerate(results["documents"][0]):
     
